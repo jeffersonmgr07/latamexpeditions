@@ -1222,6 +1222,10 @@
     anchor.before(wrapper);experiencePickupPanel=wrapper;
     const input=wrapper.querySelector('#lxExperiencePickupInput'),check=wrapper.querySelector('#lxExperienceMeeting');
     const error=wrapper.querySelector('#lxExperiencePickupError');
+    // Solo los productos que lo solicitan inician con punto de encuentro; se puede cambiar.
+    if(trigger.dataset.bookDefaultMeeting==='true'){
+      check.checked=true;input.disabled=true;
+    }
     input.addEventListener('input',()=>{if(input.value.trim())error.hidden=true});
     check.addEventListener('change',()=>{
       input.disabled=check.checked;error.hidden=true;
