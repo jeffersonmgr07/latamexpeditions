@@ -110,7 +110,7 @@ const PRECIOS = {
   'islas-ballestas-paracas': 40.0,
   'cartagena-centro-getsemani': 25.0,
   'islas-rosario-baru': 65.0,
-  'city-tour-medellin': 35.0,
+  'city-tour-medellin': 40.0,
   'comuna-13-medellin': 29.0,
   'guatape-piedra-penol': 49.0,
   'tour-pablo-escobar': 39.0,
